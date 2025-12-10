@@ -3,380 +3,25 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>M Manohar Reddy — AI/ML Developer</title>
+  <title>M Manohar Reddy</title>
   <meta name="description" content="Portfolio of M Manohar Reddy: AI/ML Developer and Full-Stack Engineer">
-  <meta property="og:title" content="M Manohar Reddy — AI/ML Developer">
-  <meta property="og:image" content="portfolio.jpg">
+  <meta property="og:title" content="M Manohar Reddy">
+  <meta property="og:image" content="images/portfolio.jpg">
   <meta property="og:description" content="Driven AI/ML Developer and Full Stack Engineer building real-world tech solutions">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
   <link rel="icon" href="images/favicon.ico" />
   <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <!-- LINK to external CSS -->
+  <link rel="stylesheet" href="styles.css">
   <script src="https://platform.linkedin.com/badges/js/profile.js" async defer></script>
   <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
   <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-  <style>
-    :root {
-      --accent: #3b82f6;
-      --bg: #0f172a;
-      --text: #f1f5f9;
-      --highlight: #1a73e8;
-    }
-
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    body {
-      font-family: 'Inter', sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      overflow-x: hidden;
-      line-height: 1.6;
-    }
-
-    header {
-      position: fixed;
-      top: 0;
-      width: 100%;
-      padding: 1rem 2rem;
-      background: rgba(15, 23, 42, 0.7);
-      backdrop-filter: blur(10px);
-      z-index: 999;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    nav ul {
-      list-style: none;
-      display: flex;
-      gap: 1rem;
-    }
-
-    nav a {
-      color: var(--text);
-      text-decoration: none;
-      font-weight: bold;
-      transition: color 0.3s;
-    }
-
-    nav a:hover {
-      color: var(--accent);
-    }
-
-    .hero {
-      height: 100vh;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-      background: linear-gradient(to right, #1e3a8a, #3b82f6);
-      position: relative;
-    }
-
-    .hero h2 {
-      font-size: 3rem;
-      margin: 0;
-      animation: fadeInDown 1s ease-in-out;
-    }
-
-    .hero p {
-      font-size: 1.2rem;
-      color: #cbd5e1;
-      animation: fadeInUp 1s ease-in-out 0.3s;
-    }
-
-    .typed-text {
-      font-size: 1.5rem;
-      color: #fff;
-      margin-top: 1rem;
-      animation: fadeInUp 1s ease-in-out 0.6s;
-    }
-
-    .bg-circles {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      overflow: hidden;
-      z-index: 0;
-    }
-
-    .bg-circles span {
-      position: absolute;
-      display: block;
-      width: 20px;
-      height: 20px;
-      background: rgba(255, 255, 255, 0.15);
-      border-radius: 50%;
-      animation: move 20s linear infinite;
-    }
-
-    .hero .content {
-      z-index: 1;
-      position: relative;
-    }
-
-    @keyframes move {
-      0% { transform: translateY(0) scale(1); }
-      100% { transform: translateY(-1000px) scale(0.5); }
-    }
-
-    @keyframes fadeInDown {
-      0% { opacity: 0; transform: translateY(-20px); }
-      100% { opacity: 1; transform: translateY(0); }
-    }
-
-    @keyframes fadeInUp {
-      0% { opacity: 0; transform: translateY(20px); }
-      100% { opacity: 1; transform: translateY(0); }
-    }
-
-    section {
-      padding: 4rem 2rem;
-      max-width: 1100px;
-      margin: auto;
-    }
-
-    h2 {
-      color: var(--accent);
-      margin-bottom: 1rem;
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 2rem;
-      margin-top: 2rem;
-    }
-
-    .card {
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      backdrop-filter: blur(10px);
-      padding: 1.5rem;
-      border-radius: 12px;
-      text-align: center;
-      transition: transform 0.3s, box-shadow 0.3s;
-    }
-
-    .card:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 12px 20px rgba(0,0,0,0.2);
-    }
-
-    .btn {
-      background: var(--accent);
-      color: #fff;
-      padding: 0.8rem 1.5rem;
-      border: none;
-      border-radius: 10px;
-      font-weight: bold;
-      transition: background 0.3s, transform 0.3s;
-      cursor: pointer;
-    }
-
-    .btn:hover {
-      background: var(--highlight);
-      transform: translateY(-2px);
-    }
-
-
-     .typed-heading {
-        font-size: 2rem;
-        font-weight: 700;
-        color: var(--accent);
-        white-space: nowrap;
-        overflow: hidden;
-        border-right: 2px solid var(--accent);
-        width: fit-content;
-        animation: blink 0.7s step-end infinite;
-        }
-
-        @keyframes blink {
-        50% {
-            border-color: transparent;
-        }
-    }
-
-     .skill-card {
-        opacity: 0;
-        transform: translateY(30px);
-        transition: opacity 0.6s ease-out, transform 0.6s ease-out;
-        background: rgba(255, 255, 255, 0.03);
-        border: 1px solid rgba(255, 255, 255, 0.1);
-        backdrop-filter: blur(6px);
-        border-radius: 12px;
-        padding: 1rem;
-        text-align: center;
-        font-weight: bold;
-        font-size: 1.1rem;
-        box-shadow: 0 0 0 transparent;
-        }
-
-        .skill-card.show {
-        opacity: 1;
-        transform: translateY(0);
-        animation: pulse-skill 2s infinite ease-in-out;
-        }
-
-        .skill-card:hover {
-        transform: translateY(-5px) scale(1.05);
-        box-shadow: 0 0 20px var(--highlight);
-        transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-
-        @keyframes pulse-skill {
-        0%, 100% { box-shadow: 0 0 5px var(--highlight); }
-        50% { box-shadow: 0 0 20px var(--highlight); }
-        }
-
-    .profile-pic {
-        width: 160px;
-        height: 160px;
-        border-radius: 50%;
-        border: 4px solid var(--accent);
-        object-fit: cover;
-        margin-bottom: 1.5rem;
-        box-shadow: 0 0 20px rgba(59, 130, 246, 0.5);
-        animation: pulse-glow 3s infinite;
-        }
-
-        @keyframes pulse-glow {
-        0%, 100% { box-shadow: 0 0 0px var(--accent); }
-        50% { box-shadow: 0 0 20px var(--accent); }
-    }
-     .typed-heading {
-        font-size: 2rem;
-        font-weight: 700;
-        color: #00e6e6; /* Matches theme accent */
-        white-space: nowrap;
-        overflow: hidden;
-        border-right: 2px solid #00e6e6;
-        width: fit-content;
-        animation: blink 0.7s step-end infinite;
-    }
-        .project-card {
-        opacity: 0;
-        transform: translateY(30px);
-        transition: opacity 0.6s ease-out, transform 0.6s ease-out;
-        background: rgba(255, 255, 255, 0.03);
-        border: 1px solid rgba(255, 255, 255, 0.1);
-        backdrop-filter: blur(6px);
-        border-radius: 12px;
-        padding: 1rem;
-        text-align: center;
-        font-weight: bold;
-        box-shadow: 0 0 0 transparent;
-        }
-
-        .project-card.show {
-        opacity: 1;
-        transform: translateY(0);
-        animation: pulse-skill 2s infinite ease-in-out;
-        }
-
-        .project-card:hover {
-        transform: translateY(-5px) scale(1.05);
-        box-shadow: 0 0 20px var(--highlight);
-        transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-        @keyframes fadeInSectionTitle {
-            0% { opacity: 0; transform: translateY(20px); }
-            100% { opacity: 1; transform: translateY(0); }
-            }
-
-            h2 {
-            color: #00e6e6; /* Change this color to match your theme */
-            font-size: 2.5rem;
-            animation: fadeInSectionTitle 1s ease-out both;
-            margin-bottom: 1rem;
-            position: relative;
-        }
-        h2::after {
-            content: "";
-            position: absolute;
-            left: 0;
-            bottom: -5px;
-            width: 60px;
-            height: 3px;
-            background: #00e6e6;
-            animation: pulse-bar 2s infinite;
-            }
-
-            @keyframes pulse-bar {
-            0%, 100% { box-shadow: 0 0 5px #00e6e6; }
-            50% { box-shadow: 0 0 15px #00e6e6; }
-        }
-        .social-links {
-            text-align: center;
-            margin: 2rem 0;
-            }
-
-            .social-links a {
-            color: #00e6e6; /* matches your theme */
-            margin: 0 1rem;
-            font-size: 1.8rem;
-            transition: transform 0.3s ease, color 0.3s ease;
-            }
-
-            .social-links a:hover {
-            transform: scale(1.3);
-            color: var(--highlight); /* animated glow */
-        }
-         .glow {
-            position: absolute;
-            width: 40vw;
-            height: 40vh;
-            background: radial-gradient(circle, rgba(72, 0, 255, 0.15), transparent 70%);
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
-            z-index: 2;
-            animation: pulse 8s infinite alternate;
-            filter: blur(30px);
-        }
-
-        @keyframes pulse {
-            0% {
-                opacity: 0.3;
-                transform: translate(-50%, -50%) scale(0.9);
-            }
-            100% {
-                opacity: 0.7;
-                transform: translate(-50%, -50%) scale(1.1);
-            }
-        }
-
-        .particles-container {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            z-index: 3;
-            pointer-events: none;
-        }
-
-        .particle {
-            position: absolute;
-            background: white;
-            border-radius: 50%;
-            opacity: 0;
-            pointer-events: none;
-        }
-        @media (max-width: 768px) {
-          
-  </style>
 </head>
 <body>
+ <main class="container"> 
   <header>
     <h1>Manohar Reddy</h1>
     <div class="hamburger" onclick="toggleMenu()">
@@ -402,7 +47,7 @@
     </div>
     <div id="particles-container" class="particles-container"></div>
     <div class="content">
-      <img src="manuimage.jpg" alt="Manohar Reddy" class="profile-pic" aria-label="Manohar Reddy Photo" />
+      <img src="images/manuimage.jpg" alt="Manohar Reddy" class="profile-pic" aria-label="Manohar Reddy Photo" />
     </div>
     <div class="content">
       <h2 class="typed-heading"><span id="typed-name"></span></h2>
@@ -411,79 +56,166 @@
     </div>
   </section>
 
- <section id="about" data-aos="zoom-in">
+  <section id="about" data-aos="zoom-in">
     <h2>About Me: </h2>
-    <p>I am a passionate Computer Science Engineer specializing in Artificial Intelligence and Machine Learning, currently pursuing my degree at SRM Institute of Science and Technology. With hands-on experience in building real-world AI products, I enjoy solving challenges with code, developing scalable full-stack systems, and automating tasks with intelligence. I aim to build products that are not just smart, but impactful. I’m also actively exploring entrepreneurship and futuristic technologies.</p>
+    <p>I’m a Computer Science Engineering student specializing in Artificial Intelligence & Machine Learning, driven by a strong passion for building real-world, impactful products. My work sits at the intersection of AI and full-stack development — I love taking ideas from concept to deployment, whether it's training ML models, engineering scalable backends, or designing clean, user-focused web interfaces.<br><br>
+       I’ve built and deployed multiple production-ready projects using modern technologies like React, Node.js, Express, MongoDB, Tailwind, and cloud platforms such as Vercel, Render, and Netlify. I also work hands-on with Python, deep learning frameworks, and data engineering fundamentals to create practical AI solutions.<br><br>
+       Beyond coding, I’m someone who enjoys solving meaningful problems, learning fast, and continuously improving through real-world projects. I’m currently seeking an internship opportunity where I can contribute, grow, and work with teams building innovative software and AI systems.<br><br>
+       If you're looking for a developer who blends strong technical skills with curiosity, discipline, and a builder’s mindset — that’s exactly what I bring to the table.</p>
   </section>
 
   <section id="resume" data-aos="zoom-in">
-  <h2>Resume: </h2>
-  <p>You can view and download my resume below.</p><br>
-  <a href="resume.pdf" class="btn resume-btn" download>Download Resume</a>
-</section>
-  
+    <h2>Resume: </h2>
+    <p>You can view and download my resume below.</p><br>
+    <a href="resume.pdf" class="resume-btn" download>
+  <i class="fas fa-download"></i> Download Resume
+</a>
+  </section>
+
   <section id="experience" data-aos="zoom-in">
     <h2>Experience: </h2>
     <div class="grid">
-      <div class="card project-card" data-aos="zoom-in">
-        <h3>Web Development Inter</h3>
+      <div class="card project-card skill-like">
+        <h3>Web Development Intern</h3>
         <p>CodeAlpha (MSME registered), Remote</p><br>
         <p>- Working on real-world projects using HTML, CSS, JavaScript.</p>
         <p>- Version control with Git and Github; UI/UX principles.</p>
-        <p>- Hosting live projects on Netliy/Vercel; weekly task submissions.</p>
-        </ul>
+        <p>- Hosting live projects on Netlify/Vercel; weekly task submissions.</p>
       </div>
     </div>
   </section>
 
+
   <section id="skills" data-aos="zoom-in">
-    <h2>Skills: </h2>
-    <div class="grid">
-      <div class="card skill-card" data-aos="zoom-in">Python</div>
-      <div class="card skill-card" data-aos="zoom-in">C++</div>
-      <div class="card skill-card" data-aos="zoom-in">JavaScript</div>
-      <div class="card skill-card" data-aos="zoom-in">TensorFlow</div>
-      <div class="card skill-card" data-aos="zoom-in">Node.js</div>
-      <div class="card skill-card" data-aos="zoom-in">React.js</div>
-      <div class="card skill-card" data-aos="zoom-in">MongoDB</div>
-      <div class="card skill-card" data-aos="zoom-in">Firebase</div>
-    </div>
-  </section>
+  <h2>Skills</h2>
+
+  <!-- ====== Skills (category-wise, compact) ====== -->
+<div class="skills-category">
+  <h3>Frontend Development</h3>
+  <div class="skills-grid">
+    <div class="skill-item"><i class="fab fa-html5 skill-icon"></i><span>HTML5</span></div>
+    <div class="skill-item"><i class="fab fa-css3-alt skill-icon"></i><span>CSS3</span></div>
+    <div class="skill-item"><i class="fas fa-mobile-alt skill-icon"></i><span>Responsive UI</span></div>
+    <div class="skill-item"><i class="fab fa-js-square skill-icon"></i><span>JavaScript (DOM)</span></div>
+    <div class="skill-item"><i class="fab fa-react skill-icon"></i><span>React.js (Hooks)</span></div>
+    <div class="skill-item"><i class="fas fa-bolt skill-icon"></i><span>Vite / CRA</span></div>
+    <div class="skill-item"><i class="fas fa-feather-alt skill-icon"></i><span>Tailwind CSS</span></div>
+    <div class="skill-item"><i class="fas fa-network-wired skill-icon"></i><span>API Integration (REST)</span></div>
+  </div>
+</div>
+
+<div class="skills-category">
+  <h3>Backend Development</h3>
+  <div class="skills-grid">
+    <div class="skill-item"><i class="fab fa-node-js skill-icon"></i><span>Node.js</span></div>
+    <div class="skill-item"><i class="fas fa-server skill-icon"></i><span>Express.js</span></div>
+    <div class="skill-item"><i class="fas fa-user-lock skill-icon"></i><span>Auth (JWT, bcrypt)</span></div>
+    <div class="skill-item"><i class="fas fa-project-diagram skill-icon"></i><span>REST API Design</span></div>
+    <div class="skill-item"><i class="fas fa-cogs skill-icon"></i><span>Middleware & Routing</span></div>
+    <div class="skill-item"><i class="fas fa-exclamation-triangle skill-icon"></i><span>Error Handling</span></div>
+  </div>
+</div>
+
+<div class="skills-category">
+  <h3>Databases</h3>
+  <div class="skills-grid">
+    <div class="skill-item"><i class="fas fa-database skill-icon"></i><span>MongoDB + Mongoose</span></div>
+    <div class="skill-item"><i class="fas fa-sitemap skill-icon"></i><span>NoSQL Schema Design</span></div>
+    <div class="skill-item"><i class="fas fa-edit skill-icon"></i><span>CRUD Operations</span></div>
+    <div class="skill-item"><i class="fas fa-filter skill-icon"></i><span>Indexing & Aggregations (basic)</span></div>
+  </div>
+</div>
+
+<div class="skills-category">
+  <h3>DevOps / Deployment</h3>
+  <div class="skills-grid">
+    <div class="skill-item"><i class="fab fa-vuejs skill-icon"></i><span>Vercel</span></div>
+    <div class="skill-item"><i class="fab fa-npm skill-icon"></i><span>Netlify</span></div>
+    <div class="skill-item"><i class="fas fa-server-cloud skill-icon"></i><span>Render</span></div>
+    <div class="skill-item"><i class="fas fa-cogs skill-icon"></i><span>Build Pipelines</span></div>
+    <div class="skill-item"><i class="fas fa-key skill-icon"></i><span>Env Variables</span></div>
+    <div class="skill-item"><i class="fas fa-rocket skill-icon"></i><span>Production Deployments</span></div>
+  </div>
+</div>
+
+<div class="skills-category">
+  <h3>Tools & Technologies</h3>
+  <div class="skills-grid">
+    <div class="skill-item"><i class="fab fa-git-alt skill-icon"></i><span>Git & GitHub</span></div>
+    <div class="skill-item"><i class="fas fa-vial skill-icon"></i><span>Postman / Thunder Client</span></div>
+    <div class="skill-item"><i class="fas fa-code skill-icon"></i><span>VS Code</span></div>
+    <div class="skill-item"><i class="fab fa-npm skill-icon"></i><span>NPM / Yarn</span></div>
+    <div class="skill-item"><i class="fas fa-vector-square skill-icon"></i><span>Figma (basic)</span></div>
+  </div>
+</div>
+<!-- ====== end skills block ====== -->
+
+
+</section>
 
   <section id="certificates" data-aos="zoom-in">
     <h2>Certificates: </h2>
     <div class="grid">
-      <div class="card skill-card" data-aos="zoom-in">
-        <h3>Apna College Sigma 8.0</h3>
+      
+      <div class="card skill-card skill-like">
+        <h3>Apna College Sigma 8.0</h3><br>
+      <img src="images/appna.png" alt="BookMyDoc Screenshot" style="width:100%; border-radius:10px; margin-bottom:1rem; cursor:pointer;">
+        </a>
         <p>Completed full-stack web development: </p><br>
         <p>Completed full-stack web development training under Sigma 8.0 by Apna College, covering HTML, CSS, JavaScript, React.js, Node.js, Express, and MongoDB with real-world project building.</p><br>
-        <a href="https://drive.google.com/your-certificate-link" target="_blank" class="btn">View Certificate</a>
-      </div>
-      <div class="card skill-card" data-aos="zoom-in">
-        <h3>Apna College Sigma 8.0</h3>
-        <p>DSA in C++: </p><br>
-        <p>Mastered Data Structures and Algorithms with C++. Covered recursion, trees, graphs, dynamic programming, STL and more for coding interviews.</p><br>
-        <a href="https://drive.google.com/your-certificate-link" target="_blank" class="btn">View Certificate</a>
-      </div>
+        <a href="YOUR_CERTIFICATE_LINK"
+    class="icon-link" target="_blank" aria-label="View Certificate">
+    <i class="fas fa-file-alt"></i>
+</a>
     </div>
     
+    <div class="card skill-card skill-like">
+        <h3>Apna College Sigma 8.0</h3><br>
+      <img src="images/appna.png" alt="BookMyDoc Screenshot" style="width:100%; border-radius:10px; margin-bottom:1rem; cursor:pointer;">
+     </a>
+     <p>DSA in C++: </p><br>
+        <p>Mastered Data Structures and Algorithms with C++. Covered recursion, trees, graphs, dynamic programming, STL and more for coding interviews.</p><br><br><br>
+        <a href="YOUR_CERTIFICATE_LINK"
+   class="icon-link" target="_blank" aria-label="View Certificate">
+   <i class="fas fa-file-alt"></i>
+</a>
 
+      </div>
+    </div>
   </section>
 
-  <section id="projects" data-aos="zoom-in">
-    <h2>Projects: </h2>
-    <div class="grid">
-      <div class="card project-card" data-aos="zoom-in">
-        <h3>SRM DocSafe - AI</h3>
-        <p>AI-powered student document portal with OCR, smart search, and secure storage.</p><br>
-        <a href="#" class="btn">Github Repo</a>
-        </div>
+  <section id="projects" data-aos="zoom-in" >
+    <h2>Projects: </h2> <div class="grid">
+   <!-- BookMyDoc project card -->
+    <div class="card project-card skill-like" >
+      <h3>BookMyDoc</h3>
+     <a href="https://bookmydoc-frontend.vercel.app" target="_blank" rel="noopener">
+      <img src="images/bookmydoc.png" alt="BookMyDoc Screenshot" style="width:100%; border-radius:10px; margin-bottom:1rem; cursor:pointer;">
+     </a>
+      <p> Doctor Appointment Platform — Full-Stack app built with <strong>React + Vite</strong>, <strong>Node.js + Express</strong>, <strong>MongoDB</strong>, Admin Panel & Cloud Deployments. </p> <br>
+      <a href="https://github.com/M-Manohar-Reddy30/BookMyDoc"
+   class="icon-link" target="_blank" aria-label="GitHub Repo">
+   <i class="fab fa-github"></i>
+</a>
 
-        <div class="card project-card" data-aos="zoom-in">
-        <h3>SpamShield AI</h3>
-        <p>Spam classifier using NLP and custom deep learning models to detect scam & phishing emails.</p><br>
-        <a href="#" class="btn">GitHub Repo</a>
-        </div>
+      </a>
+    </div>
+
+  
+      <!-- SpamShield AI project card -->
+      <div class="card project-card skill-like">
+        <h3>DeepLearn</h3>
+        <a href="https://deeplearn-setup-t925.vercel.app" target="_blank" rel="noopener">
+      <img src="images/deeplearn.png" alt="BookMyDoc Screenshot" style="width:100%; border-radius:10px; margin-bottom:1rem; cursor:pointer;">
+     </a>
+        <p>A full-stack deep-learning demo combining a Next.js frontend with backend ML logic — showcasing image processing and real-time model output.</p><br>
+        <a href="https://github.com/M-Manohar-Reddy30/deeplearn-setup"
+   class="icon-link" target="_blank" aria-label="GitHub Repo">
+   <i class="fab fa-github"></i>
+</a>
+
+</a>
+      </div>
     </div>
   </section>
 
@@ -492,19 +224,20 @@
     <p><strong>Email:</strong> manoharreddyind@gmail.com</p>
     <p><strong>Phone:</strong> 90199916906</p>
 
-     <div class="social-links" data-aos="zoom-in">
+    <div class="social-links" data-aos="zoom-in">
       <a href="https://github.com/manoharreddy-ai" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
       <a href="https://www.linkedin.com/in/manoharreddy-ai" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
       <a href="https://instagram.com/manohar_insta" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
       <a href="https://facebook.com/manohar.fb" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
     </div>
-
   </section>
 
   <footer style="text-align: center; padding: 2rem; background: var(--bg); border-top: 1px solid #333;">
-    <p>© 2025 M Manohar Reddy | All Rights Reserved</p>
+    <p>© 2025 M Manohar Reddy</p>
   </footer>
 
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
   <script>
     const nameText = "Hi, I'm M Manohar Reddy";
     let nameIndex = 0;
@@ -519,7 +252,7 @@
     typeName();
 
     const typed = new Typed('#typed', {
-      strings: ['AI/ML Developer', 'Web Developer', 'Tech Enthusiast'],
+      strings: ['AI/ML Developer', 'Full-Stack Engineer', 'Tech Enthusiast'],
       typeSpeed: 60,
       backSpeed: 30,
       backDelay: 2000,
@@ -541,10 +274,8 @@
     });
 
     function toggleMenu() {
-  const navbar = document.getElementById('navbar');
-  navbar.classList.toggle('active');
+  document.getElementById("navbar").classList.toggle("active");
 }
-
 
     const particlesContainer = document.getElementById('particles-container');
     const particleCount = 80;
@@ -611,12 +342,25 @@
         }, 2000);
       }, 10);
     });
-       
 
-  </script>
-<script>
-  AOS.init();
+    AOS.init();
+  
+  
+  function toggleMenu() {
+    const nav = document.getElementById('navbar');
+    nav.classList.toggle('active');
+  }
+
+  // optional: close mobile menu if user clicks a link
+  document.addEventListener('click', (e) => {
+    const nav = document.getElementById('navbar');
+    if (!nav) return;
+    if (nav.classList.contains('active') && e.target.closest('nav#navbar a')) {
+      nav.classList.remove('active');
+    }
+  });
+
 </script>
-
+ </main>
 </body>
 </html>
